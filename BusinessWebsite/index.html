@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>100 Tools - Free Online Utility Tools</title>
+  <meta name="description" content="Free online tools for PDF, Word, Images, Audio, Video, Compression and more. No installation required. Fast, reliable and secure." />
+  <meta name="keywords" content="online tools, free tools, pdf tools, word tools, image tools, convert pdf, compress image, merge pdf, split pdf, word to pdf, pdf to word" />
+  <meta property="og:title" content="100 Tools - Free Online Utility Tools" />
+  <meta property="og:description" content="Free online tools for PDF, Word, Images, Audio, Video, Compression and more. No installation required. Fast, reliable and secure." />
+  <meta property="og:type" content="website" />
+  <meta property="og-url" content="https://www.100tools.com" />
+  <meta property="og:image" content="https://www.100tools.com/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="100 Tools - Free Online Utility Tools" />
+  <meta name="twitter:description" content="Free online tools for PDF, Word, Images, Audio, Video, Compression and more. No installation required. Fast, reliable and secure." />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" />
+  <style>
+    :root {
+      --primary: 262 83% 57%;
+      --primary-foreground: 210 40% 98%;
+      --secondary: 210 10% 90%;
+      --muted: 210 10% 96%;
+      --border: 210 20% 90%;
+      --background: 0 0% 100%;
+      --foreground: 220 10% 10%;
+      --accent: 262 83% 60%;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      color: hsl(var(--foreground));
+      background-color: hsl(var(--background));
+      min-height: 100vh;
+    }
+
+    .btn-primary {
+      background-color: hsl(var(--primary));
+      border-color: hsl(var(--primary));
+      color: hsl(var(--primary-foreground));
+    }
+
+    .btn-primary:hover {
+      background-color: hsl(var(--accent));
+      border-color: hsl(var(--accent));
+    }
+
+    .card {
+      border: 1px solid hsl(var(--border));
+      border-radius: 12px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+      transition: box-shadow 0.2s;
+    }
+
+    .card:hover {
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .gradient-text {
+      background: linear-gradient(90deg, hsl(var(--primary)), hsl(var(--accent)));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .tool-card {
+      background: white;
+    }
+
+    .tool-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    }
+
+    .stats-box {
+      background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--accent)));
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+      .tool-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script src="https://unpkg.com/react@18.2.0/umd/react.production.min.js"></script>
+  <script src="https://unpkg.com/react-dom@18.2.0/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/react-router-dom@6.22.3/umd/react-router-dom.production.min.js"></script>
+  <script src="/src/app.js"></script>
+</body>
+</html>
